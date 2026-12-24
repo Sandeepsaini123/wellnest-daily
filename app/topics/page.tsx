@@ -1,0 +1,3 @@
+import type {Metadata} from "next";import {categories} from "@/data/categories";import TopicCard from "@/components/TopicCard";import Breadcrumbs from "@/components/Breadcrumbs";
+export const metadata:Metadata={title:"Wellness Topics",description:"Browse all WellNest Daily wellness topics.",alternates:{canonical:"/topics/"}};
+export default function Topics(){return(<div className="mx-auto max-w-6xl px-4 py-10"><Breadcrumbs items={[{name:"Home",href:"/"},{name:"Topics"}]}/><h1 className="mt-4 font-serif text-4xl md:text-5xl">Wellness Topics</h1><div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">{categories.map(c=><TopicCard key={c.slug} c={c}/>)}</div></div>)}

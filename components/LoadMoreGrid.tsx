@@ -1,0 +1,3 @@
+"use client";import {useState} from "react";import ArticleCard from "./ArticleCard";import type {Article} from "@/data/articles";
+export default function LoadMoreGrid({list,pageSize=9}:{list:Article[];pageSize?:number}){const [n,setN]=useState(pageSize);return(<div><div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">{list.slice(0,n).map(a=><ArticleCard key={a.id} a={a}/>)}</div>
+{n<list.length&&<div className="mt-8 text-center"><button type="button" onClick={()=>setN(n+pageSize)} className="min-h-[48px] rounded-xl border border-sage-dark px-6 font-medium text-sage-dark hover:bg-sage-light">Load More Guides</button></div>}</div>)}

@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function Breadcrumbs({items}:{items:{name:string;href?:string}[]}){return(<nav aria-label="Breadcrumb" className="text-sm text-ink/60"><ol className="flex flex-wrap gap-x-2">{items.map((i,k)=><li key={i.name} className="flex gap-2">{k>0&&<span aria-hidden="true">→</span>}{i.href?<Link className="underline-offset-2 hover:underline" href={i.href}>{i.name}</Link>:<span aria-current="page">{i.name}</span>}</li>)}</ol></nav>)}

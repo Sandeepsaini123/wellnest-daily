@@ -1,0 +1,9 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+html{scroll-behavior:smooth}
+body{@apply bg-white text-ink antialiased overflow-x-hidden}
+.prose-wn p{@apply mb-5 text-[17px] leading-[1.8] md:text-[19px]}
+.prose-wn ul,.prose-wn ol{@apply mb-5 space-y-2 pl-6 text-[17px] leading-[1.7] md:text-[19px]}
+.prose-wn ul{@apply list-disc}.prose-wn ol{@apply list-decimal}
+.prose-wn h2{@apply mb-4 mt-12 scroll-mt-24 font-serif text-2xl leading-tight md:text-[32px]}
+.prose-wn h3{@apply mb-2 mt-6 font-serif text-xl}
+:focus-visible{outline:2px solid #3730A3;outline-offset:2px}
