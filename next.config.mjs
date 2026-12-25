@@ -1,1 +1,1 @@
-export default { trailingSlash: true, output: "export" }
+export default { trailingSlash: true, output: "export", images: { unoptimized: true } }
